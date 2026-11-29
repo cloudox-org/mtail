@@ -2,7 +2,7 @@
 
 Name:    mtail
 Version: 3.0.8
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Extract metrics from application logs
 License: ASL 2.0
 URL:     https://github.com/google/%{name}
@@ -48,5 +48,8 @@ mkdir -p %{buildroot}%{_localstatedir}/log/%{name}
 %dir %{_localstatedir}/log/%{name}
 
 %changelog
-* Tue Apr 14 2026 Ivan Garcia <igarcia@cloudox.org> - 3.0.8
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 3.0.8-3
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Normalize changelog
+* Tue Apr 14 2026 Ivan Garcia <igarcia@cloudox.org> - 3.0.8-2
 - Initial packaging for the 3.0.8 branch
